@@ -1,0 +1,102 @@
+<<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Online-Shop-App</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+    </head>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        body{
+            background-color:rgb(231,233, 233);
+        }
+        h1{
+            text-align:center;
+        }
+        .online-shopping-container{
+            max-width:800px;
+            background-color:white;
+            margin:5px auto;
+            padding :10px;
+            border-radius:5px;
+            box-shadow:0 4px 8px 0 rgba(189, 189, 189, 1)
+        }
+        .product-row{
+            display:flex;
+            justify-content:space-between;
+            border:1px solid black;
+            padding:10px;
+            border-radius:5px;
+            align-items:center; 
+            margin:10px 0;  
+        }
+        button{
+            border-radius:5px;
+            padding:10px 20px;
+            background-color:blue;
+            border:none;
+            color:white;
+            cursor:pointer;
+        }
+        button:hover{
+            background-color:rgba(223, 22, 119, 1)
+        }
+        h2{
+            margin:10px 0;
+        }
+        #feedback{
+            position:fixed;
+            top:70px;
+            background-color:white;
+            color:black;
+            right:100px;
+            border-radius:5px;
+            margin :0px;
+            padding:10px;
+            weight:bold;
+            display:none;
+            color:white;
+        }
+        #totalPriceCart{
+            text-align:right;
+        }
+
+    </style>
+    <body>
+        <div class = "online-shopping-container">
+        <h1>Online Shopping</h1>
+        <p id = "feedback"></p>
+        <h2>Avaialable Products</h2>
+        <div class = "Products-container" id = "ProductsContainer">
+        <!--div class = "product-row"-->
+            <!--p>Laptop - Rs. 50000</p>
+            <button> Add to Cart</button>
+        </div-->
+        </div>
+        <h2> My Cart </h2>
+        <div id = "cartContainer">
+            <!--div class = "product-row"-->
+            <!--/div-->
+        </div>
+        <h2 id = "totalPriceCart">Rs.0</h2>
+        <h2>Action</h2>
+        <button id = "sortByPrice">sort by price</button>
+        <button id ="clearedCart">clearcart</button>
+    </div>
+        <!--[if lt IE 7]>
+            <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="#">upgrade your browser</a> to improve your experience.</p>
+        <![endif]-->
+        
+        <script src="script.js" async defer></script>
+    </body>
+</html>
